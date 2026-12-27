@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Vikash Jayshankar Tiwari 👋
 
-<!--
-**vikashttiwari234-byte/vikashttiwari234-byte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm an aspiring Data Analyst interested in working with data, discovering meaningful insights, and supporting data-driven business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Libraries:** Pandas, NumPy
+- **Database & Querying:** SQL, MySQL
+- **Data Visualization:** Matplotlib, Seaborn
+- **Core Skills:** Data Cleaning, Data Analysis, Exploratory Data Analysis (EDA)
+
+### 📊 Featured Project
+
+**Olist Brazilian E-Commerce Data Analysis**
+
+A Python-based e-commerce data analysis project focused on understanding business performance through data.
+
+- Data Understanding and Investigation
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Business Insights and Data Visualization
+
+[View Project on GitHub](https://github.com/vikashttiwari234-byte/Olist-Brazilian-Ecommerce-Analysis)
+
+### 📚 Currently Learning
+
+- Power BI
+- Dashboard Development
+- Business Intelligence
+
+### 🎯 Career Goal
+
+To build a career as a Data Analyst by applying analytical and technical skills to solve real-world business problems.
